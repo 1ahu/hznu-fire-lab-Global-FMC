@@ -15,7 +15,7 @@ This repository provides two versions of a satellite-based FMC retrieval framewo
 | Version | Notebook | Tree Height Input | 
 |---------|----------|-------------------|
 | **V1 (Baseline)** | `notebooks/01_FMC_retrieval_baseline.ipynb` | No |
-| **V2 (Improved)** | `notebooks/02_FMC_retrieval_treeheight.ipynb` | Yes (GEDI V2.7) |
+| **V2 (Improved)** | `notebooks/02_FMC_retrieval_treeheight.ipynb` | Yes (GEDI) |
 
 Both versions use MODIS reflectance (MCD43A4), LAI (MCD15A3H), and land cover (MCD12Q1)
 to drive a 4-layer MLP that jointly predicts EWT and Cm. FMC is then computed as:
