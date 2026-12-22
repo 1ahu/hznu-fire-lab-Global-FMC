@@ -61,7 +61,7 @@ $$\text{FMC} = \frac{\text{EWT}}{\text{Cm}} \times 100 \quad (\text{clamped to }
 | MODIS MCD43A4 | NBAR Surface Reflectance | Daily | 500 m | 7 reflectance bands + quality flags |
 | MODIS MCD15A3H | LAI / FPAR | 4-day composite | 500 m | LAI + quality flags |
 | MODIS MCD12Q1 | Land Cover Type 1 (IGBP) | Annual | 500 m | Vegetation classification |
-| GEDI L4A V2.7 | Canopy Height (rh98) | Static (2019) | ~25 m → resampled to 500 m | Tree height for woody types (V2) |
+| GEDI L4A V2.7 | Canopy Height (rh95) | Static (2019) | ~25 m → resampled to 500 m | Tree height for woody types (V2) |
 
 > **⚠️  Tree height data notice:** V2 uses a **pre-processed derived asset**
 > (`projects/ee-ahu1293659-11/assets/forest_height_2019_global`) created from
